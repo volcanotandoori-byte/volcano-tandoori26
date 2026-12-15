@@ -10,8 +10,8 @@ export const siteContent = {
     "To deliver high-quality ovens at fair prices, backed by excellent installation and maintenance service.",
   phone: "+48 509 601 817",
   whatsApp: "+48 509 601 817",
-  email: "volcano_tandoori@gmail.com",
-  address: "Walsrode, Poland",
+  email: "Volcano.tandoori@gmail.com",
+  address: "Warsaw, Poland",
   workingHours: "Sat - Thu: 9:00 AM - 6:00 PM",
 };
 
