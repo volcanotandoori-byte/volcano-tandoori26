@@ -6,6 +6,7 @@ import AccessTimeIcon from '@mui/icons-material/AccessTime'
 import WhatsAppIcon from '@mui/icons-material/WhatsApp'
 import FacebookIcon from '@mui/icons-material/Facebook'
 import { whatsAppUrl } from '../api/client'
+import { siteContent } from '../data/siteData'
 import { useSite } from '../context/SiteContext'
 import Seo, { BRAND, absoluteUrl } from '../components/Seo'
 
@@ -18,7 +19,7 @@ export default function Contact() {
     { icon: <EmailIcon />, label: 'Email', value: site?.email, href: `mailto:${site?.email}` },
     { icon: <PlaceIcon />, label: 'Address', value: site?.address },
     { icon: <AccessTimeIcon />, label: 'Working Hours', value: site?.workingHours },
-    { icon: <FacebookIcon />, label: 'Facebook', value: site?.facebookUrl && 'Our page', href: site?.facebookUrl, external: true },
+    { icon: <FacebookIcon />, label: 'Facebook', value: 'Our page', href: site?.facebookUrl || siteContent.facebookUrl, external: true },
   ].filter((i) => i.value)
 
   const localBusinessSchema = site

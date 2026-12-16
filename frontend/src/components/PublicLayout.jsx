@@ -6,11 +6,13 @@ import {
 } from '@mui/material'
 import MenuIcon from '@mui/icons-material/Menu'
 import WhatsAppIcon from '@mui/icons-material/WhatsApp'
+import FacebookIcon from '@mui/icons-material/Facebook'
 import PhoneIcon from '@mui/icons-material/Phone'
 import EmailIcon from '@mui/icons-material/Email'
 import PlaceIcon from '@mui/icons-material/Place'
 import { useSite } from '../context/SiteContext'
 import { whatsAppUrl } from '../api/client'
+import { siteContent } from '../data/siteData'
 import { BRAND } from './Seo'
 
 const links = [
@@ -151,6 +153,22 @@ export default function PublicLayout() {
         </Container>
       </Box>
 
+      <Fab
+        href={site?.facebookUrl || siteContent.facebookUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        sx={{
+          position: 'fixed',
+          bottom: site?.whatsApp ? 88 : 24,
+          right: 24,
+          bgcolor: '#1877F2',
+          color: '#fff',
+          '&:hover': { bgcolor: '#166FE5' },
+        }}
+        aria-label="Visit us on Facebook"
+      >
+        <FacebookIcon />
+      </Fab>
       {site?.whatsApp && (
         <Fab
           color="success"
