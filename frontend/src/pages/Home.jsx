@@ -34,6 +34,7 @@ export default function Home() {
         name: site.companyName || BRAND,
         url: absoluteUrl('/'),
         logo: absoluteUrl('/logo.jpg'),
+        ...(site.facebookUrl && { sameAs: [site.facebookUrl] }),
         ...(site.phone && { telephone: site.phone }),
         ...(site.email && { email: site.email }),
         ...(site.address && { address: { '@type': 'PostalAddress', streetAddress: site.address } }),

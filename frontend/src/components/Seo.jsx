@@ -1,14 +1,14 @@
 import { useEffect } from 'react'
+import { SITE_URL } from '../data/siteData'
 
-// Set VITE_SITE_URL in .env.production (e.g. https://www.volcano-tandoori.com).
-// It is REQUIRED for pre-rendered builds, otherwise canonical / og:url would point to localhost.
-// If empty (e.g. during `npm run dev`), the current site origin is used.
+// VITE_SITE_URL can override the production domain for non-production deployments.
 const SITE_URL_OVERRIDE = import.meta.env.VITE_SITE_URL || ''
 
 export const BRAND = 'Volcano Tandoori'
 const DEFAULT_IMAGE = '/hero.jpg'
 
-export const siteUrl = () => (SITE_URL_OVERRIDE || window.location.origin).replace(/\/$/, '')
+export const siteUrl = () =>
+  (SITE_URL_OVERRIDE || (import.meta.env.PROD ? SITE_URL : window.location.origin)).replace(/\/$/, '')
 
 export const absoluteUrl = (u) => {
   if (!u) return ''
