@@ -19,7 +19,7 @@ export const siteContent = {
 };
 
 export const mosaicDescription =
-  "Our new Mosaic Tandoori oven features a durable stainless steel base, beautifully decorated with unique mosaic designs that surround a high-quality handcrafted clay pot at its centre.\n\nThe clay pot is made from premium-quality clay and reinforced with traditional natural materials, following techniques that have been used for centuries to produce durable clay oven pots.\n\nIn addition, we offer customised designs and finishes to perfectly match your surroundings and complement your desired style.";
+  "This tandoor pairs a clay cooking chamber with a geometric black-and-silver mosaic exterior and a front-mounted control panel, as shown in the product photos. Its patterned finish gives the oven a distinctive look in restaurant and hospitality kitchens.\n\nChoose the Single or Twin configuration to suit your space. The specifications below list the dimensions and weight for each size. Contact our team to confirm fuel setup, installation requirements and delivery for your location.";
 
 export const products = [
   {
@@ -69,7 +69,7 @@ export const products = [
   },
   {
     id: 4,
-    name: "New Tandoori Oven",
+    name: "Mosaic Tandoor Oven",
     description: mosaicDescription,
     capacity: "",
     fuelType: "",
