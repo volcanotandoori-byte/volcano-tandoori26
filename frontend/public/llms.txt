@@ -1,0 +1,21 @@
+# Volcano Tandoori
+
+> Volcano Tandoori presents handcrafted tandoor ovens and bakery ovens for restaurants and bakeries. The site provides product information and quote requests; it does not offer online checkout.
+
+## Main pages
+
+- [Home](https://tandoori-volcano-oven.com/): Overview of the company and its ovens.
+- [Products](https://tandoori-volcano-oven.com/products): Product listings and specifications.
+- [About](https://tandoori-volcano-oven.com/about): Company background, vision, and mission.
+- [Contact](https://tandoori-volcano-oven.com/contact): Contact details and quote inquiries.
+
+## Products
+
+- [Traditional Baladi Bread Oven](https://tandoori-volcano-oven.com/products/1/traditional-baladi-bread-oven): Listed capacity of 1,500 loaves per hour, gas or diesel fuel, and dimensions of 3 x 2 m.
+- [Automatic Conveyor Oven](https://tandoori-volcano-oven.com/products/2/automatic-conveyor-oven): Listed capacity of 3,000 loaves per hour, gas fuel, and dimensions of 6 x 2 m.
+- [Rotary Rack Oven](https://tandoori-volcano-oven.com/products/3/rotary-rack-oven): Listed capacity of 18 trays, electric or gas fuel, and dimensions of 2 x 1.5 m.
+- [Mosaic Tandoor Oven](https://tandoori-volcano-oven.com/products/4/mosaic-tandoor-oven): A clay-chamber tandoor with a mosaic exterior. Single and Twin configurations have dimensions and weights listed on the product page.
+
+## Contact and quotes
+
+For current availability, configuration, fuel setup, installation, and delivery details, contact Volcano Tandoori through the [Contact page](https://tandoori-volcano-oven.com/contact).
