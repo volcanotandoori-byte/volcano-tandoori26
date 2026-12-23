@@ -26,9 +26,9 @@ export const products = [
     id: 1,
     name: "Traditional Baladi Bread Oven",
     description:
-      "A baladi bread oven for bakery production, listed at 1,500 loaves per hour. Compare its gas or diesel fuel options and 3 × 2 m footprint, then contact us to discuss your bakery's requirements.",
+      "Stainless-steel electric baladi bread oven for bakery production. Review the listed capacity and dimensions, then contact Tandoori Volcano to confirm the electrical requirements and suitability for your bakery.",
     capacity: "1,500 loaves/hour",
-    fuelType: "Gas / Diesel",
+    fuelType: "Electric",
     dimensions: "3 × 2 m",
     imageUrl: "/tandoori-solo500.jpg",
     imageUrl2: "/stock-pot-single500.jpg",
@@ -41,9 +41,9 @@ export const products = [
     id: 2,
     name: "Automatic Conveyor Oven",
     description:
-      "An automatic conveyor oven for continuous bread production. The listing shows a capacity of 3,000 loaves per hour, gas fuel and 6 × 2 m dimensions. Contact us to confirm suitability for your production line.",
+      "Stainless-steel electric conveyor oven for continuous bakery production. Review the listed capacity and dimensions, then contact Tandoori Volcano to confirm the electrical requirements and suitability for your production line.",
     capacity: "3,000 loaves/hour",
-    fuelType: "Gas",
+    fuelType: "Electric",
     dimensions: "6 × 2 m",
     imageUrl: "/stock-pot-single500.jpg",
     imageUrl2: "/tandoori-solo500.jpg",
