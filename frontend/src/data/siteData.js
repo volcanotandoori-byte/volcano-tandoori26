@@ -4,7 +4,7 @@ export const siteContent = {
   id: 1,
   companyName: "Tandoori Volcano",
   facebookUrl: "https://www.facebook.com/mina.n.sadek.5/",
-  slogan: "Authentic clay tandoor & bread ovens, handcrafted by us",
+  slogan: "Handcrafted clay tandoor ovens and commercial bakery ovens for food businesses.",
   aboutTitle: "About Us",
   aboutText:
     "We are a company specialised in manufacturing bread ovens of all types, with years of experience serving bakeries across Egypt and the region. Every oven is built by hand from the best materials to ensure efficiency, durability and energy savings.",
@@ -26,7 +26,7 @@ export const products = [
     id: 1,
     name: "Traditional Baladi Bread Oven",
     description:
-      "A traditional baladi oven for small and medium bakeries, producing evenly puffed loaves.",
+      "A baladi bread oven for bakery production, listed at 1,500 loaves per hour. Compare its gas or diesel fuel options and 3 × 2 m footprint, then contact us to discuss your bakery's requirements.",
     capacity: "1,500 loaves/hour",
     fuelType: "Gas / Diesel",
     dimensions: "3 × 2 m",
@@ -41,7 +41,7 @@ export const products = [
     id: 2,
     name: "Automatic Conveyor Oven",
     description:
-      "Conveyor-belt oven for continuous production with full control of temperature and speed.",
+      "An automatic conveyor oven for continuous bread production. The listing shows a capacity of 3,000 loaves per hour, gas fuel and 6 × 2 m dimensions. Contact us to confirm suitability for your production line.",
     capacity: "3,000 loaves/hour",
     fuelType: "Gas",
     dimensions: "6 × 2 m",
@@ -56,7 +56,7 @@ export const products = [
     id: 3,
     name: "Rotary Rack Oven",
     description:
-      "Rotary oven for European breads, rolls and pastries with even heat distribution.",
+      "A rotary rack oven for baking bread, rolls and pastries. Listed specifications include an 18-tray capacity, electric or gas fuel, and a 2 × 1.5 m footprint. Ask us to confirm the configuration for your bakery.",
     capacity: "18 trays",
     fuelType: "Electric / Gas",
     dimensions: "2 × 1.5 m",

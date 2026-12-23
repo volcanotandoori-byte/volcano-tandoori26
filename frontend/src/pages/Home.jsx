@@ -10,9 +10,9 @@ import Seo, { BRAND, absoluteUrl } from '../components/Seo'
 import { useSite } from '../context/SiteContext'
 
 const features = [
-  { icon: <BuildIcon fontSize="large" />, title: 'Handcrafted', text: 'Every oven is built by hand from top-grade materials' },
-  { icon: <VerifiedIcon fontSize="large" />, title: 'Quality & Warranty', text: 'Manufacturing warranty and energy-efficient design' },
-  { icon: <SupportAgentIcon fontSize="large" />, title: 'Installation & Service', text: 'Expert installation and after-sales support' },
+  { icon: <BuildIcon fontSize="large" />, title: 'Clay tandoor craftsmanship', text: 'Explore clay-chamber tandoors, including a distinctive mosaic model.' },
+  { icon: <VerifiedIcon fontSize="large" />, title: 'Bakery oven range', text: 'Compare baladi, conveyor and rotary rack oven models.' },
+  { icon: <SupportAgentIcon fontSize="large" />, title: 'Specifications & quotes', text: 'Review listed capacities, fuel options and dimensions, then contact us.' },
 ]
 
 export default function Home() {
@@ -44,8 +44,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title={`Tandoor & Bakery Oven Manufacturer | ${BRAND}`}
-        description="Tandoori Volcano manufactures handcrafted clay tandoor ovens and bakery ovens – baladi, conveyor and rotary. Warranty, installation and service. Get a quote."
+        title={`Handcrafted Tandoor & Bakery Ovens | ${BRAND}`}
+        description="Explore handcrafted clay tandoor ovens, baladi bread ovens, conveyor ovens and rotary rack ovens. Compare listed specifications and request a quote."
         path="/"
         schema={orgSchema}
       />
@@ -67,27 +67,26 @@ export default function Home() {
       </Container>
 
       <Container sx={{ pt: 8 }}>
-        <Typography variant="h4" component="h2" gutterBottom>Tandoor ovens and bakery ovens, made by hand</Typography>
+        <Typography variant="h4" component="h2" gutterBottom>Clay tandoor ovens and bakery equipment for professional kitchens</Typography>
         <Typography color="text.secondary" sx={{ maxWidth: 800, mb: 4 }}>
-          {BRAND} is a manufacturer of handcrafted tandoor ovens and bakery ovens. Each oven is built from
-          top-grade materials for even heat, efficient fuel use and a long service life in restaurants,
-          bakeries and food businesses.
+          {BRAND} brings together clay tandoor ovens for tandoor cooking and commercial ovens for bakery
+          production. Explore the models, compare the specifications provided, and contact us to discuss
+          which oven may suit your kitchen or bakery.
         </Typography>
         <Grid container spacing={4}>
           <Grid item xs={12} md={6}>
             <Typography variant="h6" component="h3" gutterBottom>Tandoor ovens</Typography>
             <Typography color="text.secondary">
-              Our clay tandoor ovens are made for authentic cooking, with a heat-retaining clay core. They are
-              available in sizes from domestic to jumbo, with the width, depth, height and weight listed on each
-              tandoor product page.
+              Browse clay tandoor models, including a mosaic-finished oven. Size information for standard
+              tandoor models and the Single and Twin mosaic configurations is listed on the product pages.
+              Contact us to confirm details for your intended setup.
             </Typography>
           </Grid>
           <Grid item xs={12} md={6}>
             <Typography variant="h6" component="h3" gutterBottom>Bakery ovens</Typography>
             <Typography color="text.secondary">
-              Choose from traditional baladi bread ovens, automatic conveyor ovens for continuous production, and
-              rotary rack ovens for bread, rolls and pastries. Fuel options such as gas, diesel or electric depend
-              on the model.
+              The range includes a traditional baladi bread oven, an automatic conveyor oven and a rotary
+              rack oven. Check each listing for its stated capacity, fuel options and dimensions.
             </Typography>
           </Grid>
         </Grid>
@@ -96,7 +95,7 @@ export default function Home() {
       <Container id="products" sx={{ py: 8 }}>
         <Typography variant="h4" component="h2" align="center" gutterBottom>Our Products</Typography>
         <Typography align="center" color="text.secondary" mb={5}>
-          Explore ovens designed for quality, efficiency, and lasting performance.
+          Compare clay tandoors and bakery ovens by model and listed specifications.
         </Typography>
         {error && <Alert severity="error">Could not load products</Alert>}
         {!products && !error && <Box textAlign="center"><CircularProgress /></Box>}
@@ -114,10 +113,10 @@ export default function Home() {
       </Container>
 
       <Container sx={{ pb: 4 }}>
-        <Typography variant="h4" component="h2" gutterBottom>Installation, warranty and service</Typography>
+        <Typography variant="h4" component="h2" gutterBottom>Discuss your oven requirements</Typography>
         <Typography color="text.secondary" sx={{ maxWidth: 800, mb: 3 }}>
-          Every oven comes with a manufacturing warranty and an energy-efficient design. Our team provides expert
-          installation and after-sales support, so your oven is ready for daily production.
+          Need help comparing a tandoor, baladi bread oven, conveyor oven or rotary rack oven? Contact our team
+          to discuss your requirements and confirm product specifications, availability and service details.
         </Typography>
         <Button variant="contained" size="large" component={RouterLink} to="/contact">Request a Quote</Button>
       </Container>
