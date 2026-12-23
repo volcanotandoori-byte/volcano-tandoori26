@@ -19,7 +19,6 @@ export default function ProductDetails() {
   const [previewImage, setPreviewImage] = useState(null)
 
   useEffect(() => {
-    window.scrollTo(0, 0)
     setProduct(null)
     setError(false)
     api.get(`/api/products/${id}`).then((r) => setProduct(r.data)).catch(() => setError(true))
