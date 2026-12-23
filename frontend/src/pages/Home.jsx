@@ -45,7 +45,7 @@ export default function Home() {
     <>
       <Seo
         title={`Tandoor & Bakery Oven Manufacturer | ${BRAND}`}
-        description="Volcano Tandoori manufactures handcrafted clay tandoor ovens and bakery ovens – baladi, conveyor and rotary. Warranty, installation and service. Get a quote."
+        description="Tandoori Volcano manufactures handcrafted clay tandoor ovens and bakery ovens – baladi, conveyor and rotary. Warranty, installation and service. Get a quote."
         path="/"
         schema={orgSchema}
       />

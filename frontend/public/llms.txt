@@ -1,6 +1,6 @@
-# Volcano Tandoori
+# Tandoori Volcano
 
-> Volcano Tandoori presents handcrafted tandoor ovens and bakery ovens for restaurants and bakeries. The site provides product information and quote requests; it does not offer online checkout.
+> Tandoori Volcano presents handcrafted tandoor ovens and bakery ovens for restaurants and bakeries. The site provides product information and quote requests; it does not offer online checkout.
 
 ## Main pages
 
@@ -18,4 +18,4 @@
 
 ## Contact and quotes
 
-For current availability, configuration, fuel setup, installation, and delivery details, contact Volcano Tandoori through the [Contact page](https://tandoori-volcano-oven.com/contact).
+For current availability, configuration, fuel setup, installation, and delivery details, contact Tandoori Volcano through the [Contact page](https://tandoori-volcano-oven.com/contact).

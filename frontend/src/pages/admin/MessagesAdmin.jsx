@@ -42,7 +42,7 @@ export default function MessagesAdmin() {
             </CardContent>
             <CardActions>
               <Tooltip title="Call"><IconButton href={`tel:${m.phone}`}><PhoneIcon /></IconButton></Tooltip>
-              <Tooltip title="WhatsApp"><IconButton color="success" href={whatsAppUrl(m.phone, `Hello ${m.name || ''}, thank you for contacting Volcano Tandoori! How can we help you?`.trim())} target="_blank" rel="noreferrer"><WhatsAppIcon /></IconButton></Tooltip>
+              <Tooltip title="WhatsApp"><IconButton color="success" href={whatsAppUrl(m.phone, `Hello ${m.name || ''}, thank you for contacting Tandoori Volcano! How can we help you?`.trim())} target="_blank" rel="noreferrer"><WhatsAppIcon /></IconButton></Tooltip>
               {!m.isRead && <Tooltip title="Mark as read"><IconButton onClick={() => markRead(m.id)}><DoneIcon /></IconButton></Tooltip>}
               <Tooltip title="Delete"><IconButton color="error" onClick={() => remove(m.id)}><DeleteIcon /></IconButton></Tooltip>
             </CardActions>

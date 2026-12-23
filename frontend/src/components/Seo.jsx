@@ -4,7 +4,7 @@ import { SITE_URL } from '../data/siteData'
 // VITE_SITE_URL can override the production domain for non-production deployments.
 const SITE_URL_OVERRIDE = import.meta.env.VITE_SITE_URL || ''
 
-export const BRAND = 'Volcano Tandoori'
+export const BRAND = 'Tandoori Volcano'
 const DEFAULT_IMAGE = '/hero.jpg'
 
 export const siteUrl = () =>

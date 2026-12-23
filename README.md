@@ -1,4 +1,4 @@
-# Volcano Tandoori – Bakery Ovens Website
+# Tandoori Volcano – Bakery Ovens Website
 
 A bilingual-ready company website for showcasing bakery ovens and managing website content through a dedicated admin dashboard.
 

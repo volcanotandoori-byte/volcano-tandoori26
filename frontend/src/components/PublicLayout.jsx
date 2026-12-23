@@ -32,7 +32,7 @@ const heroes = {
     subtitle: 'Explore ovens designed for quality, efficiency, and lasting performance.',
   },
   '/about': {
-    title: 'About Volcano Tandoori: Bakery & Tandoor Oven Manufacturer',
+    title: 'About Tandoori Volcano: Bakery & Tandoor Oven Manufacturer',
     subtitle: 'Learn about our craftsmanship and experience.',
   },
   '/contact': {

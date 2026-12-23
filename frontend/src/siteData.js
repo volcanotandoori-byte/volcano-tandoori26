@@ -1,7 +1,7 @@
 // frontend/src/data/siteData.js
 
 export const siteContentData = {
-  siteName: "Volcano Tandoori",
+  siteName: "Tandoori Volcano",
   heroTitle: "أفران التندوري الاحترافية للمخابز والمطاعم",
   heroSubtitle: "تصميمات متينة، كفاءة عالية في استهلاك الطاقة، وجودة تصنيع تدوم طويلاً.",
   aboutTitle: "من نحن",

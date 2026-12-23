@@ -11,7 +11,7 @@ export default function About() {
   const seo = (
     <Seo
       title={`About Us – Bakery & Tandoor Oven Maker | ${BRAND}`}
-      description="Learn about Volcano Tandoori, a manufacturer of handcrafted tandoor ovens and bakery ovens, and our approach to quality, installation and service."
+      description="Learn about Tandoori Volcano, a manufacturer of handcrafted tandoor ovens and bakery ovens, and our approach to quality, installation and service."
       path="/about"
     />
   )

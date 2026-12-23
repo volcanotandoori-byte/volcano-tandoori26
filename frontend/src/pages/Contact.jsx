@@ -39,7 +39,7 @@ export default function Contact() {
     <Container sx={{ py: 6 }}>
       <Seo
         title={`Contact & Request a Quote | ${BRAND}`}
-        description="Contact Volcano Tandoori by phone, WhatsApp or email to request a quote for tandoor ovens and bakery ovens. Address and working hours."
+        description="Contact Tandoori Volcano by phone, WhatsApp or email to request a quote for tandoor ovens and bakery ovens. Address and working hours."
         path="/contact"
         schema={localBusinessSchema}
       />
