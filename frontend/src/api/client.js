@@ -6,7 +6,7 @@ const loadProducts = () => {
   if (saved === null) return products
 
   const storedProducts = JSON.parse(saved)
-  const activeProducts = storedProducts.filter((product) => product.id !== 2)
+  const activeProducts = storedProducts.filter((product) => product.id !== 2 && product.id !== 3)
   const missingDefaults = products.filter(
     (defaultProduct) => !activeProducts.some((storedProduct) => storedProduct.id === defaultProduct.id),
   )

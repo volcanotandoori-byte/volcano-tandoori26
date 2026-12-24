@@ -30,15 +30,15 @@ export default function Products() {
     <Container sx={{ py: 6 }}>
       <Seo
         title={`Tandoor & Bakery Ovens for Sale | ${BRAND}`}
-        description="Compare clay tandoor ovens, baladi bread ovens and rotary rack ovens by listed capacity, fuel options and dimensions. Request a quote."
+        description="Explore clay tandoor ovens and an electric baladi bread oven. Review listed product details and contact us to request a quote."
         path="/products"
         schema={listSchema}
       />
       <Typography variant="h4" component="h2" gutterBottom>Tandoor Ovens & Bakery Ovens</Typography>
       <Typography color="text.secondary" mb={5} sx={{ maxWidth: 800 }}>
-        Explore clay-chamber tandoor ovens and bakery equipment for bread and pastry production. Compare the
-        capacity, fuel options and dimensions listed for each model, open a product for more details, or contact
-        us to confirm a configuration and request a quote.
+        Explore clay-chamber tandoor ovens and an electric baladi bread oven. Review the capacity, fuel type
+        and dimensions listed for each model, open a product for more details, or contact us to discuss your
+        requirements and request a quote.
       </Typography>
       {error && <Alert severity="error">Could not load products. Please try again later.</Alert>}
       {!products && !error && <Box textAlign="center"><CircularProgress /></Box>}

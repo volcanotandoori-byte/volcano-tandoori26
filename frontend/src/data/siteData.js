@@ -38,21 +38,6 @@ export const products = [
     sortOrder: 1,
   },
   {
-    id: 3,
-    name: "Rotary Rack Oven",
-    description:
-      "A rotary rack oven for baking bread, rolls and pastries. Listed specifications include an 18-tray capacity, electric or gas fuel, and a 2 × 1.5 m footprint. Ask us to confirm the configuration for your bakery.",
-    capacity: "18 trays",
-    fuelType: "Electric / Gas",
-    dimensions: "2 × 1.5 m",
-    imageUrl: "/logo.jpg",
-    imageUrl2: "",
-    isFeatured: false,
-    isVisible: true,
-    showOnHome: false,
-    sortOrder: 3,
-  },
-  {
     id: 4,
     name: "Mosaic Tandoor Oven",
     description: mosaicDescription,
