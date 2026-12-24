@@ -45,7 +45,7 @@ export default function Home() {
     <>
       <Seo
         title={`Commercial Clay Tandoor Ovens | ${BRAND}`}
-        description="Looking for a commercial clay tandoor oven? Explore our restaurant-focused mosaic model, review specifications, and request a quote."
+        description="Looking for a commercial clay tandoor oven? Explore our gas-fired mosaic model for restaurant kitchens, review specifications, and request a quote."
         path="/"
         schema={orgSchema}
       />
@@ -71,7 +71,7 @@ export default function Home() {
         <Typography color="text.secondary" sx={{ maxWidth: 800, mb: 4 }}>
           {BRAND} offers handcrafted clay tandoor ovens for home and professional cooking, including a
           mosaic-finished model for restaurant and hospitality kitchens. Compare the listed sizes and
-          dimensions, then contact us to confirm fuel setup, availability and delivery for your location.
+          dimensions, then contact us to confirm gas connection requirements, availability and delivery.
         </Typography>
         <Grid container spacing={4}>
           <Grid item xs={12} md={6}>

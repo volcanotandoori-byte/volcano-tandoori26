@@ -62,7 +62,7 @@ export default function ProductDetails() {
   const path = productPath(product)
   const baseAlt = `${product.name}${product.capacity ? ` – ${product.capacity}` : ''}`
   const title = product.id === 4
-    ? `Commercial Clay Tandoor Oven – Mosaic Model | ${BRAND}`
+    ? `Commercial Gas Clay Tandoor Oven | ${BRAND}`
     : `${product.name}${product.capacity ? ` – ${product.capacity}` : ''} | ${BRAND}`
   const description = truncate(
     `${product.id === 4 ? mosaicDescription : product.description || ''} ${specs.map(([k, v]) => `${k}: ${v}.`).join(' ')}`.trim() ||
