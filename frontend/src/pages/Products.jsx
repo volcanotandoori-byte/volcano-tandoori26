@@ -30,7 +30,7 @@ export default function Products() {
     <Container sx={{ py: 6 }}>
       <Seo
         title={`Tandoor & Bakery Ovens for Sale | ${BRAND}`}
-        description="Compare clay tandoor ovens, baladi bread ovens, conveyor ovens and rotary rack ovens by listed capacity, fuel options and dimensions. Request a quote."
+        description="Compare clay tandoor ovens, baladi bread ovens and rotary rack ovens by listed capacity, fuel options and dimensions. Request a quote."
         path="/products"
         schema={listSchema}
       />

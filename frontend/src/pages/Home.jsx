@@ -11,7 +11,7 @@ import { useSite } from '../context/SiteContext'
 
 const features = [
   { icon: <BuildIcon fontSize="large" />, title: 'Clay tandoor craftsmanship', text: 'Explore clay-chamber tandoors, including a distinctive mosaic model.' },
-  { icon: <VerifiedIcon fontSize="large" />, title: 'Bakery oven range', text: 'Compare baladi, conveyor and rotary rack oven models.' },
+  { icon: <VerifiedIcon fontSize="large" />, title: 'Bakery oven range', text: 'Compare baladi bread and rotary rack oven models.' },
   { icon: <SupportAgentIcon fontSize="large" />, title: 'Specifications & quotes', text: 'Review listed capacities, fuel options and dimensions, then contact us.' },
 ]
 
@@ -45,7 +45,7 @@ export default function Home() {
     <>
       <Seo
         title={`Handcrafted Tandoor & Bakery Ovens | ${BRAND}`}
-        description="Explore handcrafted clay tandoor ovens, baladi bread ovens, conveyor ovens and rotary rack ovens. Compare listed specifications and request a quote."
+        description="Explore handcrafted clay tandoor ovens, baladi bread ovens and rotary rack ovens. Compare listed specifications and request a quote."
         path="/"
         schema={orgSchema}
       />
@@ -85,8 +85,8 @@ export default function Home() {
           <Grid item xs={12} md={6}>
             <Typography variant="h6" component="h3" gutterBottom>Bakery ovens</Typography>
             <Typography color="text.secondary">
-              The range includes a traditional baladi bread oven, an automatic conveyor oven and a rotary
-              rack oven. Check each listing for its stated capacity, fuel options and dimensions.
+              The range includes a traditional baladi bread oven and a rotary rack oven. Check each listing
+              for its stated capacity, fuel options and dimensions.
             </Typography>
           </Grid>
         </Grid>
@@ -115,7 +115,7 @@ export default function Home() {
       <Container sx={{ pb: 4 }}>
         <Typography variant="h4" component="h2" gutterBottom>Discuss your oven requirements</Typography>
         <Typography color="text.secondary" sx={{ maxWidth: 800, mb: 3 }}>
-          Need help comparing a tandoor, baladi bread oven, conveyor oven or rotary rack oven? Contact our team
+          Need help comparing a tandoor, baladi bread oven or rotary rack oven? Contact our team
           to discuss your requirements and confirm product specifications, availability and service details.
         </Typography>
         <Button variant="contained" size="large" component={RouterLink} to="/contact">Request a Quote</Button>

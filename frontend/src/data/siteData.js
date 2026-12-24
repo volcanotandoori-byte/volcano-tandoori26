@@ -38,21 +38,6 @@ export const products = [
     sortOrder: 1,
   },
   {
-    id: 2,
-    name: "Automatic Conveyor Oven",
-    description:
-      "Stainless-steel electric conveyor oven for continuous bakery production. Review the listed capacity and dimensions, then contact Tandoori Volcano to confirm the electrical requirements and suitability for your production line.",
-    capacity: "3,000 loaves/hour",
-    fuelType: "Electric",
-    dimensions: "6 × 2 m",
-    imageUrl: "/stock-pot-single500.jpg",
-    imageUrl2: "/tandoori-solo500.jpg",
-    isFeatured: true,
-    isVisible: true,
-    showOnHome: false,
-    sortOrder: 2,
-  },
-  {
     id: 3,
     name: "Rotary Rack Oven",
     description:

@@ -6,12 +6,13 @@ const loadProducts = () => {
   if (saved === null) return products
 
   const storedProducts = JSON.parse(saved)
+  const activeProducts = storedProducts.filter((product) => product.id !== 2)
   const missingDefaults = products.filter(
-    (defaultProduct) => !storedProducts.some((storedProduct) => storedProduct.id === defaultProduct.id),
+    (defaultProduct) => !activeProducts.some((storedProduct) => storedProduct.id === defaultProduct.id),
   )
-  if (missingDefaults.length === 0) return storedProducts
+  if (missingDefaults.length === 0 && activeProducts.length === storedProducts.length) return activeProducts
 
-  const mergedProducts = [...storedProducts, ...missingDefaults]
+  const mergedProducts = [...activeProducts, ...missingDefaults]
   saveProducts(mergedProducts)
   return mergedProducts
 }
