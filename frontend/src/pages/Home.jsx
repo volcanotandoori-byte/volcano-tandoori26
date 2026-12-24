@@ -44,8 +44,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title={`Handcrafted Tandoor & Bakery Ovens | ${BRAND}`}
-        description="Explore handcrafted clay tandoor ovens and an electric baladi bread oven. Review listed specifications and request a quote."
+        title={`Commercial Clay Tandoor Ovens | ${BRAND}`}
+        description="Looking for a commercial clay tandoor oven? Explore our restaurant-focused mosaic model, review specifications, and request a quote."
         path="/"
         schema={orgSchema}
       />
@@ -67,11 +67,11 @@ export default function Home() {
       </Container>
 
       <Container sx={{ pt: 8 }}>
-        <Typography variant="h4" component="h2" gutterBottom>Clay tandoor ovens and bakery equipment for professional kitchens</Typography>
+        <Typography variant="h4" component="h2" gutterBottom>Commercial clay tandoor ovens for restaurant kitchens</Typography>
         <Typography color="text.secondary" sx={{ maxWidth: 800, mb: 4 }}>
-          {BRAND} brings together clay tandoor ovens for tandoor cooking and commercial ovens for bakery
-          production. Explore the models, compare the specifications provided, and contact us to discuss
-          which oven may suit your kitchen or bakery.
+          {BRAND} offers handcrafted clay tandoor ovens for home and professional cooking, including a
+          mosaic-finished model for restaurant and hospitality kitchens. Compare the listed sizes and
+          dimensions, then contact us to confirm fuel setup, availability and delivery for your location.
         </Typography>
         <Grid container spacing={4}>
           <Grid item xs={12} md={6}>

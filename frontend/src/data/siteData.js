@@ -19,7 +19,7 @@ export const siteContent = {
 };
 
 export const mosaicDescription =
-  "This tandoor pairs a clay cooking chamber with a geometric black-and-silver mosaic exterior and a front-mounted control panel, as shown in the product photos. Its patterned finish gives the oven a distinctive look in restaurant and hospitality kitchens.\n\nChoose the Single or Twin configuration to suit your space. The specifications below list the dimensions and weight for each size. Contact our team to confirm fuel setup, installation requirements and delivery for your location.";
+  "This commercial clay tandoor oven pairs a clay cooking chamber with a geometric black-and-silver mosaic exterior and a front-mounted control panel, as shown in the product photos. Its patterned finish gives the oven a distinctive look in restaurant and hospitality kitchens.\n\nChoose the Single or Twin configuration to suit your space. The specifications below list the dimensions and weight for each size. Contact our team to confirm fuel setup, installation requirements and delivery for your location.";
 
 export const products = [
   {

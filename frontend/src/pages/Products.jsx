@@ -29,12 +29,12 @@ export default function Products() {
   return (
     <Container sx={{ py: 6 }}>
       <Seo
-        title={`Tandoor & Bakery Ovens for Sale | ${BRAND}`}
-        description="Explore clay tandoor ovens and an electric baladi bread oven. Review listed product details and contact us to request a quote."
+        title={`Commercial Clay Tandoor Oven & Bakery Oven | ${BRAND}`}
+        description="Explore a commercial clay tandoor oven for restaurant kitchens and an electric baladi bread oven. Review product details and request a quote."
         path="/products"
         schema={listSchema}
       />
-      <Typography variant="h4" component="h2" gutterBottom>Tandoor Ovens & Bakery Ovens</Typography>
+      <Typography variant="h4" component="h2" gutterBottom>Commercial Clay Tandoor Ovens & Bakery Ovens</Typography>
       <Typography color="text.secondary" mb={5} sx={{ maxWidth: 800 }}>
         Explore clay-chamber tandoor ovens and an electric baladi bread oven. Review the capacity, fuel type
         and dimensions listed for each model, open a product for more details, or contact us to discuss your

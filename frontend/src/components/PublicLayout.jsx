@@ -25,7 +25,7 @@ const links = [
 // Hero (and its H1) only for these pages. Product details and 404 have their own H1.
 const heroes = {
   '/': {
-    title: 'Handcrafted Tandoor Ovens & Commercial Bakery Ovens',
+    title: 'Commercial Clay Tandoor Ovens for Restaurants',
   },
   '/products': {
     title: 'Our Tandoor Ovens & Bakery Ovens',
