@@ -3,7 +3,7 @@ export const SITE_URL = "https://tandoori-volcano-oven.com";
 export const siteContent = {
   id: 1,
   companyName: "Tandoori Volcano",
-  facebookUrl: "https://www.facebook.com/mina.n.sadek.5/",
+  facebookUrl: "https://www.facebook.com/",
   slogan: "Handcrafted clay tandoor ovens and commercial bakery ovens for food businesses.",
   aboutTitle: "About Us",
   aboutText:
