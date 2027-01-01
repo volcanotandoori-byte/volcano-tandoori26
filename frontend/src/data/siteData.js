@@ -1,5 +1,6 @@
 export const SITE_URL = "https://tandoori-volcano-oven.com";
 
+// Rebuild trigger after enabling prerendered product pages.
 export const siteContent = {
   id: 1,
   companyName: "Tandoori Volcano",
